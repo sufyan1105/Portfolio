@@ -182,10 +182,9 @@ INDEX_BODY = """
   <!-- HERO -->
   <section class="hero">
     <div class="aurora-bg" aria-hidden="true"><span></span><span></span><span></span></div>
-    <!-- decorative: the name is the h1 below; the portrait is the same photo as the About avatar -->
+    <!-- decorative: the name is the h1 below. No photo on the site by choice. -->
     <div class="hero-stage" aria-hidden="true">
       <p class="hero-word"><span>S</span><span>U</span><span>F</span><span>Y</span><span>A</span><span>N</span></p>
-      <img class="hero-portrait" src="assets/hero-portrait.webp" alt="" width="760" height="653" fetchpriority="high" />
       <p class="hero-caption left" data-i18n="avail.roles.value">Werkstudent &middot; Internship</p>
       <p class="hero-caption right" data-i18n="avail.location.value">Hof, Bavaria</p>
     </div>
@@ -223,7 +222,6 @@ INDEX_BODY = """
     <div class="container about-grid">
       <div class="avatar-wrap reveal">
         <div class="avatar no-photo">
-          <img src="assets/profile.jpg" alt="Sufyan Arshad Kadiwala" data-i18n-alt="about.photo.alt" width="150" height="150" />
           <span class="avatar-initials" aria-hidden="true">SK</span>
         </div>
       </div>
@@ -285,7 +283,6 @@ ABOUT_BODY = """
     <div class="container about-grid">
       <div class="avatar-wrap reveal">
         <div class="avatar no-photo">
-          <img src="assets/profile.jpg" alt="Sufyan Arshad Kadiwala" data-i18n-alt="about.photo.alt" width="150" height="150" />
           <span class="avatar-initials" aria-hidden="true">SK</span>
         </div>
       </div>

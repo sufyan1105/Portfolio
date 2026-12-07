@@ -633,18 +633,6 @@ function renderCertificates() {
 }
 
 
-// ---------- Profile photo ----------
-// The avatar starts on the "SK" initials and only swaps to the photo once it
-// actually loads, so a missing assets/profile.jpg degrades cleanly.
-function initAvatar() {
-  document.querySelectorAll(".avatar img").forEach((img) => {
-    const avatar = img.closest(".avatar");
-    const reveal = () => avatar.classList.remove("no-photo");
-    if (img.complete && img.naturalWidth > 0) reveal();
-    else img.addEventListener("load", reveal, { once: true });
-  });
-}
-
 // ---------- Theme ----------
 function initTheme() {
   const root = document.documentElement;
@@ -836,7 +824,6 @@ initActiveNav();
 initMobileMenu();
 initEmailLinks();
 initCopyEmail();
-initAvatar();
 initYear();
 initScrollFx();
 initSpotlight();

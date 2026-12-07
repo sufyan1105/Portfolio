@@ -271,22 +271,6 @@ h1, h2, h3, .logo, .btn, .hero-word, .avail-card .value, .project-icon {
   from { opacity: 0; letter-spacing: .02em; }
   to { opacity: 1; letter-spacing: -0.045em; }
 }
-.hero-portrait {
-  position: absolute;
-  bottom: 0; left: 0; right: 0;
-  margin: 0 auto;   /* not translateX: the riseIn animation owns transform */
-  height: 100%;
-  width: auto;
-  max-width: none;
-  filter: saturate(.85) contrast(1.05);
-  translate: calc((var(--mx, 50%) - 50%) * .03) calc(var(--p, 0) * 16%);
-  scale: calc(1 - var(--p, 0) * .08);
-  transform-origin: 50% 100%;
-  will-change: translate, scale;
-  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 99%);
-  mask-image: linear-gradient(to bottom, #000 72%, transparent 99%);
-  animation: riseIn 1s var(--ease) .25s both;
-}
 .hero-caption {
   position: absolute;
   bottom: 5%;
@@ -456,14 +440,7 @@ main { counter-reset: sec; }
 }
 .avatar { box-shadow: 8px 8px 0 var(--accent); }
 .avatar:hover { transform: translate(-3px, -3px); }
-.avatar img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  object-position: center 22%;
-  display: block;
-}
-/* Until assets/profile.jpg loads, show the "SK" initials instead */
-.avatar.no-photo img { display: none; }
+/* No photo on the site by choice: the avatar shows the "SK" initials. */
 .avatar-initials { display: none; }
 .avatar.no-photo .avatar-initials { display: block; }
 .about-text {
